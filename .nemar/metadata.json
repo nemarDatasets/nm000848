@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "ding, Ashely": {},
+    "Zhang, Yiru": {},
+    "Xie, Youshu": {},
+    "He, Yongzhi": {},
+    "Wang, Yunyun": {},
+    "Lu, Jiachun": {},
+    "Pang, Rizhao": {},
+    "Yang, Ya": {},
+    "Wang, Wenchun": {},
+    "Chen, Zhesi": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/7tcrj59w2p.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1186/s40001-025-02597-1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000848",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000848",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS during attention tasks in brain injury and healthy controls (Ding et al. 2025)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "944 MB (326 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during four attention tasks (digital cancellation test, paced auditory serial addition test, Stroop colour-word test, and trail making test) in patients with brain injury and healthy controls. The dataset supports study of cortical activation and functional connectivity in frontoparietal networks, with relevance to neuroplasticity of attentional function. Continuous-wave intensity data (730 and 850 nm) are provided in BIDS-NIRS/SNIRF format, converted from the public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS recordings at 730 and 850 nm were collected during DCT, PASAT, Stroop and TMT attention tasks. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling; 325 recordings totaling about 29.5 hours were converted.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Brain Injuries",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001930"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "cortical activation"
+    }
+  ],
+  "source_hash": "09bcc3a895203d633a80908127563a3206249b97cc15d5e692b940ff734c72ac"
+}
