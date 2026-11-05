@@ -1,0 +1,46 @@
+{
+ "id": "mendeley_7tcrj59w2p",
+ "cid": "mendeley:7tcrj59w2p",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 9751,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 6825,
+   "warning:JSON_KEY_RECOMMENDED": 2926
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 325,
+  "ok": 325,
+  "data_exact": 325,
+  "n_times_ok": 325,
+  "time_equal": 325,
+  "mne_ok": 325
+ },
+ "events": {
+  "expected": 1641,
+  "tsv": 1641,
+  "src_stim_rows": 1641,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 1959,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 403
+ },
+ "files": 1959,
+ "bytes": 992076316,
+ "subjects": 325,
+ "hours": 29.467,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

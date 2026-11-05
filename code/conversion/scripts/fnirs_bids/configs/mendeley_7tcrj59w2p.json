@@ -1,0 +1,19 @@
+{
+ "task_regex": "^(DCT|PASAT|TMT|Stoop)/",
+ "group_regex": "^DCT/(BI|HC)/",
+ "participants_note": [
+  "Group (BI = brain-injured, HC = healthy control) is taken from the DCT folder of the release; subjects without a DCT recording have group n/a.",
+  "The linked paper (doi:10.1186/s40001-025-02597-1) reports 44 healthy middle-aged and elderly persons; the release also contains brain-injured patients (title)."
+ ],
+ "not_converted_note": "Not converted: the Homer procResult/procInput/userdata of each .nirs file (processed output), the MNI channel coordinates (mni.mat, Channel.mat, MNI*.xlsx), activation maps (*.nii) and group averages (alldcAvg.mat, mean_Oxy_Hb.mat); the census position class (MNI) refers to these files, not to optodes.tsv, which holds the 2-D layout of the .nirs files.",
+ "known_gaps": [
+  "tasks per the paper: DCT (digital cancellation test), PASAT (paced auditory serial addition test), Stroop colour-word test (folder spelled Stoop), TMT (trail making test)",
+  "trial_type condition_1/condition_2 are the two unnamed Homer stimulus columns; the release does not define them (in TMT recordings condition_2 follows condition_1 by 30 s three times; in PASAT one pair 150 s apart)",
+  "subject grouping across the four task folders needs the person key from the source file names (see review NEEDS_CODE-1); until then each recording is a separate subject"
+ ],
+ "known_issues": [
+  "participants.tsv has one row per recording, not per person: the release names each recording folder with personal identifiers, which this copy does not use, so the recordings of one person in the four task folders are separate subjects (325 subjects; the census estimates 87 persons). Within-person analyses across tasks are not possible with this copy",
+  "Group (BI = brain-injured, HC = healthy control) is known only for the DCT recordings; it is n/a for the other recordings",
+  "The intensity unit is not stated (channels.tsv units n/a)"
+ ]
+}

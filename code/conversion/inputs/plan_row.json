@@ -1,0 +1,18 @@
+{
+ "id": "mendeley_7tcrj59w2p",
+ "cid": "mendeley:7tcrj59w2p",
+ "decision": "convert",
+ "reason": "",
+ "family": "homer_nirs",
+ "fam_order": "2",
+ "hours": "29.47",
+ "participants": "87",
+ "format": "nirs",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "4.35",
+ "n_files": "1",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/7tcrj59w2p",
+ "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: "
+}

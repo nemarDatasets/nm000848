@@ -64,3 +64,10 @@ The study is clinical research and presents new information about patients with 
 - trial_type condition_1/condition_2 are the two unnamed Homer stimulus columns; the release does not define them (in TMT recordings condition_2 follows condition_1 by 30 s three times; in PASAT one pair 150 s apart).
 - subject grouping across the four task folders needs the person key from the source file names (see review NEEDS_CODE-1); until then each recording is a separate subject.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/mendeley_7tcrj59w2p/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 40 outlier recordings.
+- sourcedata/paper/10.1186_s40001-025-02597-1.pdf: open-access PDF of the paper (CC-BY).

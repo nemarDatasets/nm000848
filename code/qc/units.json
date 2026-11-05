@@ -1,0 +1,59 @@
+{
+ "id": "mendeley_7tcrj59w2p",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_7tcrj59w2p/bids",
+ "n_recordings": 325,
+ "n_read": 325,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 325,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 325
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "n/a": 31200
+   },
+   "units_snirf": {
+    "none": 31200
+   },
+   "median_channel_sd_p50": 3.02501,
+   "median_channel_sd_range": [
+    0.02394,
+    25.7825
+   ],
+   "median_level_p50": 61.1311,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "11.0": 325
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 325
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 325,
+  "events_total": 1641,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 46.3
+}
