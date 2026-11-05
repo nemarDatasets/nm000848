@@ -1,0 +1,9 @@
+{
+  "TaskName": "Stoop",
+  "SamplingFrequency": 11.0,
+  "NIRSChannelCount": 96,
+  "NIRSSourceOptodeCount": 24,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 311.818,
+  "RecordingType": "continuous"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "mendeley_7tcrj59w2p",
+  "cid": "mendeley:7tcrj59w2p",
+  "format": "nirs",
+  "n_selected": 325,
+  "n_ok": 325,
+  "n_fail": 0,
+  "subjects": 325,
+  "hours": 29.467,
+  "rt_all": true,
+  "converter_commit": "ca02b73ce3"
+}

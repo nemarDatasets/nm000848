@@ -1,0 +1,37 @@
+{
+  "Name": "fNIRS during attention tasks in brain injury and healthy controls (Ding et al. 2025)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "ding, Ashely",
+    "Zhang, Yiru",
+    "Xie, Youshu",
+    "He, Yongzhi",
+    "Wang, Yunyun",
+    "Lu, Jiachun",
+    "Pang, Rizhao",
+    "Yang, Ya",
+    "Wang, Wenchun",
+    "Chen, Zhesi"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17632/7tcrj59w2p.1",
+    "https://doi.org/10.1186/s40001-025-02597-1"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "ca02b73ce3",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17632/7tcrj59w2p.1",
+      "URL": "https://doi.org/10.17632/7tcrj59w2p.1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1186/s40001-025-02597-1)."
+}

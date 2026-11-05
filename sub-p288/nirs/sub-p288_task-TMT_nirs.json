@@ -1,0 +1,9 @@
+{
+  "TaskName": "TMT",
+  "SamplingFrequency": 11.0,
+  "NIRSChannelCount": 96,
+  "NIRSSourceOptodeCount": 24,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 312.273,
+  "RecordingType": "continuous"
+}
