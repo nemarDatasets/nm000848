@@ -71,3 +71,5 @@ The study is clinical research and presents new information about patients with 
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 40 outlier recordings.
 - sourcedata/paper/10.1186_s40001-025-02597-1.pdf: open-access PDF of the paper (CC-BY).
+
+Subject map removed for privacy; BIDS labels are unchanged.

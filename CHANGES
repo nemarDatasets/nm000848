@@ -1,3 +1,6 @@
+1.0.2
+  - Subject map removed for privacy; BIDS labels are unchanged.
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (0 files, 0 bytes; 1 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
