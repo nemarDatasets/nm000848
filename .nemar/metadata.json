@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during four attention tasks (digital cancellation, PASAT, Stroop colour-word, and trail making) in brain-injured patients and healthy middle-aged and elderly controls. The data were collected to characterize cortical activation and functional connectivity, particularly in frontoparietal networks, as a possible mechanism of attentional neuroplasticity after brain injury. This copy contains 325 continuous-wave recordings converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS recordings at 730 and 850 nm were acquired during DCT, PASAT, Stroop and TMT attention tasks. Original Homer .nirs files were converted to SNIRF without filtering, resampling or rescaling. Stimulus onsets were stored as events.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "ding, Ashely": {},
     "Zhang, Yiru": {},
@@ -13,6 +18,33 @@
     "Wang, Wenchun": {},
     "Chen, Zhesi": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "attention"
+    },
+    {
+      "term": "Brain Injuries",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001930"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "frontoparietal network"
+    },
+    {
+      "term": "Neuronal Plasticity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/7tcrj59w2p.1",
@@ -35,49 +67,25 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS during attention tasks in brain injury and healthy controls (Ding et al. 2025)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "944 MB (326 files)"
+    "946 MB (327 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".yml"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during four attention tasks (digital cancellation test, paced auditory serial addition test, Stroop colour-word test, and trail making test) in patients with brain injury and healthy controls. The dataset supports study of cortical activation and functional connectivity in frontoparietal networks, with relevance to neuroplasticity of attentional function. Continuous-wave intensity data (730 and 850 nm) are provided in BIDS-NIRS/SNIRF format, converted from the public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS recordings at 730 and 850 nm were collected during DCT, PASAT, Stroop and TMT attention tasks. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling; 325 recordings totaling about 29.5 hours were converted.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    },
-    {
-      "term": "Brain Injuries",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001930"
-    },
-    {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "cortical activation"
-    }
-  ],
-  "source_hash": "09bcc3a895203d633a80908127563a3206249b97cc15d5e692b940ff734c72ac"
+  "source_hash": "3db2fc1d57df700c318807d7bc8ec09d061c51652e7340d6017f0d5e95a8a04f"
 }
