@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during attention tasks in brain injury and healthy controls (Ding et al. 2025)",
+  "Name": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -33,5 +33,8 @@
       "URL": "https://doi.org/10.17632/7tcrj59w2p.1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1186/s40001-025-02597-1)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1186/s40001-025-02597-1).",
+  "EthicsApprovals": [
+    "General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)"
+  ]
 }
