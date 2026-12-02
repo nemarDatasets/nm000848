@@ -24,17 +24,17 @@ ding, Ashely, Zhang, Yiru, Xie, Youshu, He, Yongzhi, Wang, Yunyun, Lu, Jiachun, 
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence declared by the source repository).
 - Ethics approvals recorded in dataset_description.json: General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010).
 
 
 ## At a glance
 
-- 325 participant(s); 325 SNIRF recording(s); task(s): DCT, PASAT, Stoop, TMT; sampling 11.0 Hz (conversion is signal-identical; details in Conversion below).
+- 325 recording-level BIDS subject folders (`sub-p001`..`sub-p325`, one per recording, not 325 distinct individuals); 325 SNIRF recording(s); task(s): DCT, PASAT, Stoop, TMT; sampling 11.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
-- Recordings converted: 325 of 325 selected (nirs files in the release); subjects: 325; total duration: 29.467 h.
+- Recordings converted: 325 of 325 selected (nirs files in the release); recording-level BIDS `sub-*` folders: 325 (one per recording; not 325 distinct people); total duration: 29.467 h.
 - fNIRS recording files found by the census, by format: {'nirs': 325}. Only the nirs files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'mat': 14, 'nii': 13, 'xlsx': 8}. They stay available from the source repository.
 - Not converted: the Homer procResult/procInput/userdata of each .nirs file (processed output), the MNI channel coordinates (mni.mat, Channel.mat, MNI*.xlsx), activation maps (*.nii) and group averages (alldcAvg.mat, mean_Oxy_Hb.mat); the census position class (MNI) refers to these files, not to optodes.tsv, which holds the 2-D layout of the .nirs files.
@@ -45,9 +45,9 @@ ding, Ashely, Zhang, Yiru, Xie, Youshu, He, Yongzhi, Wang, Yunyun, Lu, Jiachun, 
 
 ## Participants
 
-- participants.tsv lists the 325 converted subjects. Columns group come from the source participants.tsv or the recording file headers (83 subjects).
+- `participants.tsv` contains 325 rows matching the 325 recording-level BIDS `sub-*` folders (`sub-p001`..`sub-p325`), with one row per recording rather than one row per unique person. Because the upstream release encoded person identity inside folder names containing personal identifiers that were stripped during de-identification (and no independently verified de-identified person key exists without restoring those sensitive source names), recordings from the same individual across the four attention tasks could not be linked into multi-session person IDs. The `group` column (`BI` = brain-injured, `HC` = healthy control) is populated from the DCT task folder (83 recordings) and is `n/a` for the remaining recordings.
 - Group (BI = brain-injured, HC = healthy control) is taken from the DCT folder of the release; subjects without a DCT recording have group n/a.
-- The linked paper (doi:10.1186/s40001-025-02597-1) reports 44 healthy middle-aged and elderly persons; the release also contains brain-injured patients (title).
+- The linked paper (doi:10.1186/s40001-025-02597-1) reports a healthy middle-aged and elderly cohort; the release also contains brain-injured patients (title).
 - Census value, population: Brain injury, healthy controls (source: paper (gold)).
 
 ## Conversion
@@ -61,7 +61,7 @@ ding, Ashely, Zhang, Yiru, Xie, Youshu, He, Yongzhi, Wang, Yunyun, Lu, Jiachun, 
 
 ## Known issues
 
-- participants.tsv has one row per recording, not per person: the release names each recording folder with personal identifiers, which this copy does not use, so the recordings of one person in the four task folders are separate subjects (325 subjects; the census estimates 87 persons). Within-person analyses across tasks are not possible with this copy.
+- participants.tsv has one row per recording, not per person: the release names each recording folder with personal identifiers, which this copy does not use, so the recordings of one person across the four task folders are organized as 325 recording-level `sub-*` folders (estimated ~87 unique individuals in the upstream release; not 325 separate people). Within-person analyses across tasks are not possible with this copy.
 - Group (BI = brain-injured, HC = healthy control) is known only for the DCT recordings; it is n/a for the other recordings.
 - The intensity unit is not stated (channels.tsv units n/a).
 
@@ -82,7 +82,7 @@ ding, Ashely, Zhang, Yiru, Xie, Youshu, He, Yongzhi, Wang, Yunyun, Lu, Jiachun, 
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/mendeley_7tcrj59w2p/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/mendeley_7tcrj59w2p/: provenance and manifest files from the source release (original .nirs files omitted for privacy; available at https://doi.org/10.17632/7tcrj59w2p.1) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 40 outlier recordings.

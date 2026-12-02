@@ -1,6 +1,6 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR release
 
-## mendeley_7tcrj59w2p/: the original release, exactly as downloaded
+## mendeley_7tcrj59w2p/: selected provenance and metadata files from the source release
 
 - Source: mendeley mendeley:7tcrj59w2p, DOI https://doi.org/10.17632/7tcrj59w2p.1, URL https://doi.org/10.17632/7tcrj59w2p.1
 - Title (repository metadata): The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study
@@ -21,3 +21,6 @@ Every original file was screened (archives and office files member by member, HD
 
 - 10.1186_s40001-025-02597-1.pdf: Cortical activation and functional connectivity during different attention tasks using functional near-infrared spectroscopy in middle-aged and elderly people (https://doi.org/10.1186/s40001-025-02597-1), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
 
+## Omitted source files (2026-12-02)
+
+- Original raw files remain omitted from sourcedata/ because upstream folder names carried personal identifiers and acquisition dates; full originals remain at https://doi.org/10.17632/7tcrj59w2p.1.
