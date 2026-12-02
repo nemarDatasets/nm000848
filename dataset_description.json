@@ -24,17 +24,19 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS for this NEMAR deposit"
     }
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17632/7tcrj59w2p.1",
+      "DOI": "10.17632/7tcrj59w2p.1",
       "URL": "https://doi.org/10.17632/7tcrj59w2p.1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1186/s40001-025-02597-1).",
   "EthicsApprovals": [
     "General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)"
-  ]
+  ],
+  "Version": "1.0.3",
+  "DatasetVersion": "1.0.3"
 }

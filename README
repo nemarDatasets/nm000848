@@ -6,6 +6,11 @@ NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 The study is clinical research and presents new information about patients with brain injury maintaining attentional function through enhanced activation of frontoparietal networks and functional connectivity across brain regions, suggesting a possible mechanism for neuroplasticity of attentional [...]
 
+
+## Citation and contact
+
+ding, Ashely, Zhang, Yiru, Xie, Youshu, He, Yongzhi, Wang, Yunyun, Lu, Jiachun, Pang, Rizhao, Yang, Ya, Wang, Wenchun, Chen, Zhesi. "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study". https://doi.org/10.17632/7tcrj59w2p.1. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:7tcrj59w2p)
@@ -15,6 +20,17 @@ The study is clinical research and presents new information about patients with 
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1186/s40001-025-02597-1 (Cortical activation and functional connectivity during different attention tasks using functional near-infrared spectroscopy in middle-aged and elderly people) [paper link (confirmed, repo;title)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010).
+
+
+## At a glance
+
+- 325 participant(s); 325 SNIRF recording(s); task(s): DCT, PASAT, Stoop, TMT; sampling 11.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
@@ -70,6 +86,5 @@ The study is clinical research and presents new information about patients with 
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 40 outlier recordings.
-- sourcedata/paper/10.1186_s40001-025-02597-1.pdf: open-access PDF of the paper (CC-BY).
 
 Subject map removed for privacy; BIDS labels are unchanged.
