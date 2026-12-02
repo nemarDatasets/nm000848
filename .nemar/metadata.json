@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during four attention tasks (digital cancellation, PASAT, Stroop colour-word, and trail making) in brain-injured patients and healthy middle-aged and elderly controls. The data were collected to characterize cortical activation and functional connectivity, particularly in frontoparietal networks, as a possible mechanism of attentional neuroplasticity after brain injury. This copy contains 325 continuous-wave recordings converted to BIDS-NIRS (SNIRF) from the public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS recordings at 730 and 850 nm were acquired during DCT, PASAT, Stroop and TMT attention tasks. Original Homer .nirs files were converted to SNIRF without filtering, resampling or rescaling. Stimulus onsets were stored as events.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from brain-injured patients and healthy controls performing four attention tasks: digital cancellation, PASAT, Stroop, and Trail Making. It supports investigation of cortical activation and functional connectivity in frontoparietal networks, and of possible neuroplasticity mechanisms underlying preserved attention after brain injury. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with a sampling rate of about 11 Hz while participants performed the DCT, PASAT, Stroop and TMT attention tasks. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,9 +23,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
       "term": "attention"
     },
     {
@@ -43,6 +40,11 @@
       "term": "Neuronal Plasticity",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -78,8 +80,6 @@
   "formats": [
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -87,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3db2fc1d57df700c318807d7bc8ec09d061c51652e7340d6017f0d5e95a8a04f"
+  "source_hash": "4791f4c5816bb4e02fdb2406fa473cacf2c0f2b866df3415cd14084b0501096d"
 }
