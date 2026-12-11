@@ -1,3 +1,6 @@
+1.0.5  2026-12-11
+  - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
+
 1.0.4 2026-12-02
   - Reconciled README recording-level vs participant-level documentation consistently: clarified that the 325 BIDS sub-* folders and participants.tsv rows represent 325 individual task recordings (~87 estimated people) rather than 325 distinct people, without restoring sensitive source identifiers.
   - Updated release Version to 1.0.4 and aligned CHANGES with 2026-12-02.
