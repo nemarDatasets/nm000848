@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during four attention tasks (digital cancellation test, paced auditory serial addition test, Stroop colour-word test, and trail making test) in brain-injured patients and healthy controls. It was released to examine cortical activation and functional connectivity in frontoparietal networks as a possible mechanism of attentional neuroplasticity. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, comprising 325 recordings. Group labels (brain-injured vs healthy control) are available only for the DCT recordings (83 recordings); they are n/a for the other tasks.",
-  "methods_description": "Continuous-wave fNIRS was recorded at wavelengths of 730 and 850 nm with a sampling rate of about 11 Hz during DCT, PASAT, Stroop and TMT attention tasks. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were written to events.tsv.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of cortical activation acquired during four attention tasks (digital cancellation, PASAT, Stroop, and trail making) in brain-injured patients and healthy controls. It is a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release, comprising 325 recording-level folders (one per recording, not 325 distinct individuals; roughly 87 unique people are estimated) and about 29.5 hours of data. The study examines how patients with brain injury maintain attentional function through enhanced frontoparietal activation and functional connectivity, which may reflect neuroplasticity. The associated paper (doi:10.1186/s40001-025-02597-1) is a related publication reporting a healthy middle-aged and elderly cohort using the same attention tasks; it is not a data paper for this brain-injury release.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 730 and 850 nm with a sampling rate of about 11 Hz during DCT, PASAT, Stroop, and TMT attention tasks. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling, and the conversion was verified by re-reading the files and comparing samples against the source.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,28 +26,22 @@
       "term": "attention"
     },
     {
-      "term": "brain injury"
+      "term": "Brain Injuries",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001930"
     },
     {
       "term": "functional connectivity"
     },
     {
-      "term": "neuroplasticity"
+      "term": "Neuronal Plasticity",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
     },
     {
       "term": "frontoparietal network"
-    },
-    {
-      "term": "digital cancellation test"
-    },
-    {
-      "term": "paced auditory serial addition test"
-    },
-    {
-      "term": "Stroop colour-word test"
-    },
-    {
-      "term": "trail making test"
     }
   ],
   "related_identifiers": [
@@ -59,7 +53,7 @@
     {
       "identifier": "10.1186/s40001-025-02597-1",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000848",
@@ -81,6 +75,7 @@
     "946 MB (327 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -90,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6fe771bb06c3838215e727780e4f31ea6eaba815bd5ed869b2f92c8e21b68b55"
+  "source_hash": "8b6846d320cc4b5baa11fd4e2155d096a379809cb5389ba37f8e3695bfb5e505"
 }
