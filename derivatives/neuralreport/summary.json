@@ -1,5 +1,12 @@
 {
+  "qc_passed": true,
+  "dataset_id": "nm000848",
   "dataset_name": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "n_subjects": 325,
-  "n_recordings": 325
+  "modality": "fnirs",
+  "n_recording_folders": 325,
+  "estimated_unique_individuals": 87,
+  "n_recordings": 325,
+  "channels_per_recording": 96,
+  "sampling_rate_hz": 11.0,
+  "total_duration_hours": 29.467
 }
