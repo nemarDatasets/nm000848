@@ -15,5 +15,7 @@
   "participants.tsv has one row per recording, not per person: the release names each recording folder with personal identifiers, which this copy does not use, so the recordings of one person in the four task folders are separate subjects (325 subjects; the census estimates 87 persons). Within-person analyses across tasks are not possible with this copy",
   "Group (BI = brain-injured, HC = healthy control) is known only for the DCT recordings; it is n/a for the other recordings",
   "The intensity unit is not stated (channels.tsv units n/a)"
- ]
+ ],
+ "name": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
+ "license": "CC-BY-4.0"
 }
