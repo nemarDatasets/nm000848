@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during four attention tasks (digital cancellation, PASAT, Stroop colour-word, and trail making) in brain-injured patients and healthy controls. It was released to examine cortical activation and functional connectivity in frontoparietal networks as a possible mechanism of neuroplasticity of attention. The data are converted to BIDS-NIRS (SNIRF) from a public Mendeley Data release and comprise 325 recordings at 11 Hz with wavelengths of 730 and 850 nm.",
-  "methods_description": "Continuous-wave fNIRS (730 and 850 nm, 11 Hz) was recorded during DCT, PASAT, Stroop and TMT attention tasks. Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling, and stimulus onsets were written to events.tsv.",
+  "description": "Continuous-wave fNIRS recordings of cortical activation and functional connectivity in frontoparietal networks during four attention tasks (digital cancellation, paced auditory serial addition, Stroop, and trail making) in brain-injured patients and healthy controls. The release comprises 325 task recordings from roughly 87 individuals, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data deposit. Recordings are indexed at the recording level, so cross-task person linkage is not possible.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 48 source-detector pairs at 730 and 850 nm (96 channels). Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Stimulus onsets were exported to events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,15 +26,17 @@
       "term": "attention"
     },
     {
+      "term": "functional connectivity"
+    },
+    {
       "term": "Brain Injuries",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001930"
     },
     {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "neuroplasticity"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "frontoparietal network"
@@ -75,11 +77,12 @@
     ".json",
     ".md",
     ".py",
+    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "3f5eb8ad6e4bac9fb4d6a98ed1e413f845d37daed240a8226e8ace1b6919951a"
+  "source_hash": "31cff6c40efe8d6485ba3cfd1af71bded46cf97e8826d6eac130206ff43d245d"
 }
