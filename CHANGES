@@ -32,4 +32,4 @@
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into a local output folder (subsequently replaced by derivatives/neuralreport/ where applicable).
 
 1.0.0
-  - Initial private NEMAR copy.
+  - Initial NEMAR BIDS deposit.
