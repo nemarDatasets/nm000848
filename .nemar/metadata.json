@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "description": "Continuous-wave fNIRS recordings of cortical activation and functional connectivity in frontoparietal networks during four attention tasks (digital cancellation, paced auditory serial addition, Stroop, and trail making) in brain-injured patients and healthy controls. The release comprises 325 task recordings from roughly 87 individuals, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data deposit. Recordings are indexed at the recording level, so cross-task person linkage is not possible.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 48 source-detector pairs at 730 and 850 nm (96 channels). Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling. Stimulus onsets were exported to events files.",
+  "description": "Continuous-wave fNIRS recordings of cortical activation and functional connectivity in frontoparietal networks during four attention tasks (digital cancellation, PASAT, Stroop, and trail making) in brain-injured patients and healthy controls. The release contains 325 task recordings from roughly 87 individuals, converted to BIDS-NIRS (SNIRF) from a public Mendeley Data deposit.",
+  "methods_description": "fNIRS data were recorded with 96 channels (48 source-detector pairs at 730 and 850 nm) at 11 Hz during the DCT, PASAT, Stroop, and TMT attention tasks. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,12 +34,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D001930"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "frontoparietal network"
     },
     {
-      "term": "frontoparietal network"
+      "term": "Stroop test"
     }
   ],
   "related_identifiers": [
@@ -77,12 +75,11 @@
     ".json",
     ".md",
     ".py",
-    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "31cff6c40efe8d6485ba3cfd1af71bded46cf97e8826d6eac130206ff43d245d"
+  "source_hash": "ac801eb23d44c9ff6a814eea972a37f218fc46721da7c6946540d6174d8a4210"
 }
