@@ -1,5 +1,7 @@
 # The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 NEMAR BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release converted from the public Mendeley Data deposit (`10.17632/7tcrj59w2p.1`). Please cite the original data release and the associated publication (`10.1186/s40001-025-02597-1`).
 
 ## Original description (repository metadata)

@@ -1,4 +1,0 @@
-Paper: Cortical activation and functional connectivity during different attention tasks using functional near-infrared spectroscopy in middle-aged and elderly people
-DOI: https://doi.org/10.1186/s40001-025-02597-1
-Journal / year: European Journal of Medical Research (2025)
-Note: The standalone PDF copy was omitted from this BIDS repository for identifier-screen compliance; the open-access article (CC-BY-4.0) is available at https://doi.org/10.1186/s40001-025-02597-1.

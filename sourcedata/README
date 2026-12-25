@@ -1,9 +1,0 @@
-# sourcedata of this NEMAR release
-
-## Provenance and manifest files (`sourcedata/`)
-
-- Source: Mendeley Data (`mendeley:7tcrj59w2p`), DOI https://doi.org/10.17632/7tcrj59w2p.1
-- Title (repository metadata): The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see `sourcedata/LICENCE-source.txt`.
-- Retained files in `sourcedata/` (5 regular-Git text/TSV files): `sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/mendeley_7tcrj59w2p/MANIFEST.tsv`, `sourcedata/mendeley_7tcrj59w2p/EXCLUDED.tsv`, and `sourcedata/paper/LICENSE.txt`.
-- Omitted upstream binary files: Raw upstream `.nirs` folders (which carried personal identifiers and day-level acquisition dates in folder names) and the article PDF were omitted during de-identification; all converted signals are stored in BIDS SNIRF under `sub-p001/`..`sub-p325/`, and the upstream release remains available at https://doi.org/10.17632/7tcrj59w2p.1.

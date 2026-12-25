@@ -1,4 +1,5 @@
 1.0.6	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Reconciled recording-level vs participant-level documentation across the entire README (including Participants, Directory layout, and Known issues and limitations) so all sections consistently document 325 recording-level sub-* folders (sub-p001..sub-p325, 325 SNIRF recordings, ~87 estimated people) without presenting recordings as separate people or citing internal review notes.
   - Documented explicit per-recording channel count (96 channels per recording, 11 Hz sampling rate) and BIDS directory layout in README.
   - Replaced abridged LICENSE with official byte-exact CC-BY-4.0 legal text, removed stale DatasetVersion field, updated GeneratedBy CodeURL, reconciled sourcedata/ provenance notes, and scrubbed workstation paths and contact e-mails across code/.
