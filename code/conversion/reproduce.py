@@ -1,4 +1,4 @@
-"""Run fnirs_bids.convert with the bundled census inputs and sourcedata/ as the release root (metadata-enrichment step)."""
+"""Run fnirs_bids.convert with the bundled census inputs and a local copy of the source release as root (metadata-enrichment step)."""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser()
 for k in ('--id', '--source', '--inputs', '--out', '--work', '--config', '--commit'):

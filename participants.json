@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Sequential de-identified BIDS label for one recording, not one person"
   },
   "group": {
     "Description": "Group as given in the source"

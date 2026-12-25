@@ -1,21 +1,21 @@
 # The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this NEMAR copy; they are available from the source record cited under Source.
 
-NEMAR BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release converted from the public Mendeley Data deposit (`10.17632/7tcrj59w2p.1`). Please cite the original data release and the associated publication (`10.1186/s40001-025-02597-1`).
+NEMAR BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release converted from the public Mendeley Data deposit (`10.17632/7tcrj59w2p.1`). Please cite the original data release.
 
 ## Original description (repository metadata)
 
 Clinical fNIRS research examining cortical activation of frontoparietal networks and functional connectivity across brain regions during different attention tasks (`DCT`, `PASAT`, `Stoop`, `TMT`) in brain-injured patients and healthy controls.
 
-## Citation and source
+## Source
 
 - **Dataset authors**: ding, Ashely; Zhang, Yiru; Xie, Youshu; He, Yongzhi; Wang, Yunyun; Lu, Jiachun; Pang, Rizhao; Yang, Ya; Wang, Wenchun; Chen, Zhesi
 - **Upstream repository**: Mendeley Data (`mendeley:7tcrj59w2p`, Version `1`)
 - **Upstream dataset DOI**: https://doi.org/10.17632/7tcrj59w2p.1
-- **Associated paper**: https://doi.org/10.1186/s40001-025-02597-1 (*Cortical activation and functional connectivity during different attention tasks using functional near-infrared spectroscopy in middle-aged and elderly people*, *European Journal of Medical Research*, 2025)
+- **Related paper**: https://doi.org/10.1186/s40001-025-02597-1 (*European Journal of Medical Research*, 2025), by an overlapping author group using the same four attention tasks. It reports 44 enrolled and 34 analysed middle-aged and elderly people and excluded people with traumatic brain injury, so it does not describe the brain-injured patients in this release. The Mendeley record does not link to a paper.
 - **Licence**: `CC-BY-4.0` (full official legal text in `LICENSE`)
-- **Ethics approval**: General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)
+- **Ethics**: see the Ethics section below
 
 ## At a glance and recording-level organization
 
@@ -28,13 +28,12 @@ Clinical fNIRS research examining cortical activation of frontoparietal networks
 
 ## Directory layout
 
-- `dataset_description.json`: BIDS dataset metadata, authorship, `CC-BY-4.0` licence, institutional ethics approval, and versioned `SourceDatasets` provenance.
+- `dataset_description.json`: BIDS dataset metadata, authorship, `CC-BY-4.0` licence, and versioned `SourceDatasets` provenance.
 - `README`, `CHANGES`, `LICENSE`: Dataset documentation, tab-delimited release history, and full `CC-BY-4.0` legal code.
 - `participants.tsv` and `participants.json`: **325** recording-level rows (`sub-p001`..`sub-p325`) with `group` (`BI` = brain-injured, `HC` = healthy control for the 83 `DCT` recordings; `n/a` for the remaining 242 recordings where the upstream task folders did not separate diagnostic subfolders).
 - `task-DCT_events.json`, `task-PASAT_events.json`, `task-Stoop_events.json`, `task-TMT_events.json`: Task-level event sidecars (1,641 events total across per-recording `*_events.tsv` files).
 - `sub-p001/` .. `sub-p325/`: **325** recording-level BIDS directories, each containing `nirs/*_nirs.snirf`, `*_nirs.json`, `*_channels.tsv` (**96** channels), `*_optodes.tsv`, `*_coordsystem.json`, and `*_events.tsv`.
 - `derivatives/neuralreport/`: Regular-Git quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
-- `sourcedata/`: 5 de-identified provenance and checksum manifest files (`sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/mendeley_7tcrj59w2p/MANIFEST.tsv`, `sourcedata/mendeley_7tcrj59w2p/EXCLUDED.tsv`, `sourcedata/paper/LICENSE.txt`).
 - `code/`: Reproducible BIDS-NIRS conversion scripts (`code/conversion/`), processing configuration (`code/processing/`), pipeline utilities (`code/pipeline/`), quality checks (`code/qc/`), and verification notes (`code/review/`).
 
 ## Conversion
@@ -42,6 +41,10 @@ Clinical fNIRS research examining cortical activation of frontoparietal networks
 - Upstream Homer `.nirs` files (MATLAB v5) were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling: raw continuous-wave light intensity `d` -> `dataTimeSeries` (dataType 1, `NIRSCWAMPLITUDE`, **96** channels per recording), `t` -> `time`, `SD.MeasList` -> `measurementList`, `SD.Lambda` (730, 850 nm) -> `wavelengths`, 2-D `SD.SrcPos`/`DetPos` -> `optodes.tsv` (`x`, `y`, with `z` = `n/a`), and `s` stimulus onsets -> SNIRF `stim` groups and `*_events.tsv` (`duration` = `n/a` because Homer `s` stores pulse onsets only).
 - Every output SNIRF file opens cleanly with `mne.io.read_raw_snirf` and matches the upstream sample matrix, time vector, channel count (**96**), and event count bit-for-bit.
 - Upstream derived/auxiliary files (`14` `.mat` group/MNI files, `13` `.nii` activation maps, `8` `.xlsx` coordinate tables, and Homer `procResult` fields) were not converted into raw BIDS-NIRS and remain at https://doi.org/10.17632/7tcrj59w2p.1.
+
+## Ethics
+
+No ethics committee approval statement was found in the Mendeley Data record for this release, so `dataset_description.json` has no `EthicsApprovals` field. The related paper reports approval No: 2024EC3-ky010 by the General Hospital of Western Theater Command Human Research Ethics Committee for its own study, which excluded people with traumatic brain injury. Neither source says whether that approval covers the brain-injured patients in this release.
 
 ## Known issues and limitations
 

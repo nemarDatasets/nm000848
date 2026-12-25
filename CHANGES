@@ -1,3 +1,8 @@
+1.0.7	2026-12-25
+  - README: updated the source, directory layout and ethics sections to match the repository after sourcedata/ was removed; the related paper is now described as a separate study of people without brain injury.
+  - dataset_description.json: removed the EthicsApprovals entry, because that approval was reported for the related paper's cohort and not for this release.
+  - code/: corrected the re-run instructions; removed details about source file naming from the conversion review. No recording, channel or event file changed.
+
 1.0.6	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Reconciled recording-level vs participant-level documentation across the entire README (including Participants, Directory layout, and Known issues and limitations) so all sections consistently document 325 recording-level sub-* folders (sub-p001..sub-p325, 325 SNIRF recordings, ~87 estimated people) without presenting recordings as separate people or citing internal review notes.

@@ -34,9 +34,6 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1186/s40001-025-02597-1).",
-  "EthicsApprovals": [
-    "General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)"
-  ],
-  "Version": "1.0.6"
+  "HowToAcknowledge": "Please cite the original data release (doi:10.17632/7tcrj59w2p.1).",
+  "Version": "1.0.7"
 }
