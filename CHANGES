@@ -1,6 +1,8 @@
 1.0.9	2026-12-26
 	- README: scoped the ethics statement: the related paper covers healthy participants, and the trial registration it cites (ChiCTR2400087755) covers brain-injured and control groups.
 	- dataset_description.json: EthicsApprovals is now the full sentence quoted from the related paper; added the trial registration link.
+	- derivatives/neuralreport: regenerated the quality-control report from the 325 recordings.
+	- code/review/conv_validator.json: condensed to one entry per issue type, with its count and first example.
 
 1.0.8	2026-12-26
 	- Added verbatim ethics approval (No: 2024EC3-ky010) from associated publication (https://doi.org/10.1186/s40001-025-02597-1, PMC12054223) to EthicsApprovals and README.
