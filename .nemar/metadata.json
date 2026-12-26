@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "description": "Raw BIDS-NIRS release of 325 continuous-wave fNIRS attention-task recordings from people with brain injury and healthy controls. Tasks are the digital cancellation test, paced auditory serial addition test, Stroop colour-word test and trail making test. Each recording has 96 optical channels (48 source–detector pairs at 730 and 850 nm) sampled at 11 Hz. Participant identity across recordings could not be verified, so recordings should not be treated as independent subjects.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 48 source–detector pairs at 730 and 850 nm and sampled at 11 Hz during four attention tasks (DCT, PASAT, Stroop, TMT). Homer .nirs files were converted to SNIRF/BIDS-NIRS without filtering, resampling, cropping or rescaling. Events were derived from nonzero entries of the Homer stimulus matrix.",
+  "description": "Raw BIDS-NIRS release of 325 functional near-infrared spectroscopy recordings acquired during four attention tasks (digital cancellation, PASAT, Stroop colour-word, and trail making) in people with brain injury and healthy controls. Each recording has 96 optical channels (48 source-detector pairs at 730 and 850 nm) sampled at 11 Hz, totalling about 29.5 hours. Recordings were converted from Homer .nirs files to SNIRF. Because participant folder names were identifying, recordings cannot be reliably linked across tasks, and only the digital cancellation task carries group labels.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 96 intensity channels (48 source-detector pairs, 730 and 850 nm) at 11 Hz during digital cancellation, PASAT, Stroop and trail making tasks. Homer .nirs files were converted to SNIRF without filtering, resampling or rescaling. Events were taken from nonzero entries in the Homer stimulus matrix, and channels were flagged for flat or saturated signal.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,7 +38,9 @@
       "term": "trail making test"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -82,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "75262eb57365f1deff4a6091e4589a397902f4bc74ef06514ca395914b7d253f"
+  "source_hash": "bbac79365281189a4f13970fbe4526fe3b667e69a9a9f17dfcfa595acaac5579"
 }
