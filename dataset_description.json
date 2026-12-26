@@ -35,5 +35,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (doi:10.17632/7tcrj59w2p.1).",
-  "Version": "1.0.7"
+  "Version": "1.0.8",
+  "EthicsApprovals": [
+    "General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)"
+  ]
 }

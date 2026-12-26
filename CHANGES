@@ -1,3 +1,5 @@
+1.0.8	2026-12-26
+	- Added verbatim ethics approval (No: 2024EC3-ky010) from associated publication (https://doi.org/10.1186/s40001-025-02597-1, PMC12054223) to EthicsApprovals and README.
 1.0.7	2026-12-25
   - README: updated the source, directory layout and ethics sections to match the repository after sourcedata/ was removed; the related paper is now described as a separate study of people without brain injury.
   - dataset_description.json: removed the EthicsApprovals entry, because that approval was reported for the related paper's cohort and not for this release.
