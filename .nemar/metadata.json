@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "description": "Continuous-wave fNIRS recordings of cortical activation in frontoparietal networks and functional connectivity during four attention tasks (digital cancellation, PASAT, Stroop, trail making) in brain-injured patients and healthy controls. The release contains 325 task recordings (about 87 individuals) sampled at 11 Hz with 96 channels at 730 and 850 nm, converted to BIDS-NIRS (SNIRF) from a Mendeley Data deposit. Recordings were collected in a clinical setting at the General Hospital of Western Theater Command.",
-  "methods_description": "Continuous-wave fNIRS recorded at 11 Hz with 48 source-detector pairs at 730 and 850 nm while participants performed the DCT, PASAT, Stroop and TMT attention tasks. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling, with stimulus onsets exported as events files.",
+  "description": "Continuous-wave fNIRS recordings of cortical activation and functional connectivity in frontoparietal networks during four attention tasks (digital cancellation, PASAT, Stroop, trail making) in brain-injured patients and healthy controls. The BIDS-NIRS release contains 325 task recordings (SNIRF, 11 Hz, 96 channels at 730 and 850 nm) from an estimated 87 individuals. It was converted from a public Mendeley Data deposit.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 48 source-detector pairs at 730 and 850 nm during the DCT, PASAT, Stroop and TMT attention tasks. Upstream Homer .nirs files were converted to SNIRF without filtering or resampling, with stimulus onsets exported as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,9 @@
       "term": "attention"
     },
     {
-      "term": "brain injury"
+      "term": "Brain Injuries",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001930"
     },
     {
       "term": "functional connectivity"
@@ -82,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c27b0f4737758fffd3808f0f0b93793aede1d2ea4380e6431f89c0794af55082"
+  "source_hash": "b6141a6b8735378d205b333ae9ae82144815c1f6859b4709b0087a4cdbd0ec78"
 }
