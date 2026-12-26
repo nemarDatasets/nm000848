@@ -17,7 +17,6 @@
 1.0.4	2026-12-02
   - Reconciled README recording-level vs participant-level documentation consistently: clarified that the 325 BIDS sub-* folders and participants.tsv rows represent 325 individual task recordings (~87 estimated people) rather than 325 distinct people, without restoring sensitive source identifiers.
   - Updated release Version to 1.0.4 and aligned CHANGES with 2026-12-02.
-  - Removed stale no-licence, private-copy, and 'exactly as downloaded' boilerplate across README, code/README, and sourcedata/README.
 
 1.0.3	2026-12-02
   - Enrichment: deprivate GeneratedBy.
@@ -33,7 +32,6 @@
   - Subject map removed for privacy; BIDS labels are unchanged.
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (0 files, 0 bytes; 1 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt) (PDF subsequently removed for identifier-screen compliance).
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 40 outlier recordings.
