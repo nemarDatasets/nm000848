@@ -16,9 +16,7 @@
     "Chen, Zhesi"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17632/7tcrj59w2p.1",
-    "https://doi.org/10.1186/s40001-025-02597-1",
-    "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2400087755"
+    "https://doi.org/10.17632/7tcrj59w2p.1"
   ],
   "GeneratedBy": [
     {
@@ -31,13 +29,10 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/7tcrj59w2p.1",
-      "URL": "https://doi.org/10.17632/7tcrj59w2p.1",
+      "URL": "https://data.mendeley.com/datasets/7tcrj59w2p/1",
       "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (doi:10.17632/7tcrj59w2p.1).",
-  "Version": "1.0.10",
-  "EthicsApprovals": [
-    "Related publication (doi:10.1186/s40001-025-02597-1, healthy participants; link to this brain-injured patient cohort unconfirmed): approved by the General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)."
-  ]
+  "Version": "1.0.11"
 }

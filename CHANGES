@@ -1,3 +1,8 @@
+1.0.11	2026-12-26
+	- Clarified the recording-level index and group counts in README.md, participants.json and conversion notes. The number of people remains an estimate.
+	- Cited Mendeley Data version 1 (10.17632/7tcrj59w2p.1) directly and removed the healthy-volunteer study approval from dataset metadata.
+	- Documented all five stimulus codes and regenerated NeuralReport after channel quality annotations changed.
+
 1.0.10	2026-12-26
 	- Marked 26 flat/partial-flat SNIRF channels as status=bad (with status_description) across 6 *_channels.tsv files: sub-p072_task-DCT, sub-p084_task-PASAT, sub-p126_task-PASAT, sub-p139_task-PASAT, sub-p223_task-Stoop, and sub-p304_task-TMT.
 	- dataset_description.json: qualified EthicsApprovals to state it is reported for the related publication (doi:10.1186/s40001-025-02597-1, healthy participants) whose link to this brain-injured cohort is unconfirmed, matching README.md.
@@ -11,41 +16,41 @@
 1.0.8	2026-12-26
 	- Added verbatim ethics approval (No: 2024EC3-ky010) from associated publication (https://doi.org/10.1186/s40001-025-02597-1, PMC12054223) to EthicsApprovals and README.
 1.0.7	2026-12-25
-  - README: updated the source, directory layout and ethics sections to match the repository after sourcedata/ was removed; the related paper is now described as a separate study of people without brain injury.
-  - dataset_description.json: removed the EthicsApprovals entry, because that approval was reported for the related paper's cohort and not for this release.
-  - code/: corrected the re-run instructions; removed details about source file naming from the conversion review. No recording, channel or event file changed.
+	- README: updated the source, directory layout and ethics sections to match the repository after sourcedata/ was removed; the related paper is now described as a separate study of people without brain injury.
+	- dataset_description.json: removed the EthicsApprovals entry, because that approval was reported for the related paper's cohort and not for this release.
+	- code/: corrected the re-run instructions; removed details about source file naming from the conversion review. No recording, channel or event file changed.
 
 1.0.6	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Reconciled recording-level vs participant-level documentation across the entire README (including Participants, Directory layout, and Known issues and limitations) so all sections consistently document 325 recording-level sub-* folders (sub-p001..sub-p325, 325 SNIRF recordings, ~87 estimated people) without presenting recordings as separate people or citing internal review notes.
-  - Documented explicit per-recording channel count (96 channels per recording, 11 Hz sampling rate) and BIDS directory layout in README.
-  - Replaced abridged LICENSE with official byte-exact CC-BY-4.0 legal text, removed stale DatasetVersion field, updated GeneratedBy CodeURL, reconciled sourcedata/ provenance notes, and scrubbed workstation paths and contact e-mails across code/.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- Reconciled recording-level vs participant-level documentation across the entire README (including Participants, Directory layout, and Known issues and limitations) so all sections consistently document 325 recording-level sub-* folders (sub-p001..sub-p325, 325 SNIRF recordings, ~87 estimated people) without presenting recordings as separate people or citing internal review notes.
+	- Documented explicit per-recording channel count (96 channels per recording, 11 Hz sampling rate) and BIDS directory layout in README.
+	- Replaced abridged LICENSE with official byte-exact CC-BY-4.0 legal text, removed stale DatasetVersion field, updated GeneratedBy CodeURL, reconciled sourcedata/ provenance notes, and scrubbed workstation paths and contact e-mails across code/.
 
 1.0.5	2026-12-11
-  - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
+	- Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
 
 1.0.4	2026-12-02
-  - Reconciled README recording-level vs participant-level documentation consistently: clarified that the 325 BIDS sub-* folders and participants.tsv rows represent 325 individual task recordings (~87 estimated people) rather than 325 distinct people, without restoring sensitive source identifiers.
-  - Updated release Version to 1.0.4 and aligned CHANGES with 2026-12-02.
+	- Reconciled README recording-level vs participant-level documentation consistently: clarified that the 325 BIDS sub-* folders and participants.tsv rows represent 325 individual task recordings (~87 estimated people) rather than 325 distinct people, without restoring sensitive source identifiers.
+	- Updated release Version to 1.0.4 and aligned CHANGES with 2026-12-02.
 
 1.0.3	2026-12-02
-  - Enrichment: deprivate GeneratedBy.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.1186_s40001-025-02597-1.pdf from README.
-  - Version in dataset_description.json set to 1.0.3 (was None).
+	- Enrichment: deprivate GeneratedBy.
+	- Enrichment: SourceDatasets DOI bare.
+	- Enrichment: README citation section.
+	- Enrichment: README licence/ethics status.
+	- Enrichment: README at-a-glance.
+	- Enrichment: removed 4 doc/image files.
+	- Enrichment: removed stale file reference sourcedata/paper/10.1186_s40001-025-02597-1.pdf from README.
+	- Version in dataset_description.json set to 1.0.3 (was None).
 
-1.0.2
-  - Subject map removed for privacy; BIDS labels are unchanged.
+1.0.2	2026-11-18
+	- Subject map removed for privacy; BIDS labels are unchanged.
 
-1.0.1
-  - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt) (PDF subsequently removed for identifier-screen compliance).
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 40 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into a local output folder (subsequently replaced by derivatives/neuralreport/ where applicable).
+1.0.1	2026-11-05
+	- code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+	- sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt) (PDF subsequently removed for identifier-screen compliance).
+	- code/qc/ added: unit check OK; channel layout CONSISTENT, 40 outlier recordings.
+	- code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into a local output folder (subsequently replaced by derivatives/neuralreport/ where applicable).
 
-1.0.0
-  - Initial NEMAR BIDS deposit.
+1.0.0	2026-11-05
+	- Initial NEMAR BIDS deposit.

@@ -1,10 +1,12 @@
+> Historical conversion review. See the root README.md for the current task labels, group counts, event codes and study scope. Folder counts refer to recordings.
+
 VERDICT: FIX
 
 # QA review: mendeley_7tcrj59w2p (snapshot 4efc8a880f, cfg none)
 
 ## Summary
 The release (`DATA.zip`) holds 325 Homer `.nirs` files in four task folders: `DCT/{BI,HC}/` (83), `PASAT/` (78), `Stoop/`
-(83) and `TMT/` (81). The participants did several of the four attention tasks. The source folder names contain personal identifiers. The converter took each folder as a different subject, so the copy has 325 subjects
+(83) and `TMT/` (81). The participants did several of the four attention tasks. The source folder names contain personal identifiers. The converter took each folder as a different entry, so the copy has 325 recording folders
 (census: 87). Every row of participants.tsv is a recording, not a person
 (P0). The task is `unknown` although the folders name it. The BI/HC group is dropped. Per-file data and stim are exact. The
 pseudonymisation (p###) did not leak anything I could find, but the privacy gate could not have detected a leak here
@@ -50,8 +52,8 @@ pseudonymisation (p###) did not leak anything I could find, but the privacy gate
   template 3D" line refers to those files, not to the 2-D layout written to optodes.tsv.
 - Fix (config): a `not_converted_note` (below).
 
-### P3-1 Paper covers a subset
-- The linked paper (doi:10.1186/s40001-025-02597-1, OpenAlex abstract) reports 44 healthy middle-aged/elderly persons. The
+### P3-1 Related paper describes healthy volunteers
+- The related healthy-volunteer paper (doi:10.1186/s40001-025-02597-1, OpenAlex abstract) reports 44 healthy middle-aged/elderly persons. The
   dataset title adds brain-injured patients. Say so in a participants_note so the two counts are not confused.
 
 ## Checks performed
@@ -80,13 +82,13 @@ pseudonymisation (p###) did not leak anything I could find, but the privacy gate
   "group_regex": "^DCT/(BI|HC)/",
   "participants_note": [
     "Group (BI = brain-injured, HC = healthy control) is taken from the DCT folder of the release; subjects without a DCT recording have group n/a.",
-    "The linked paper (doi:10.1186/s40001-025-02597-1) reports 44 healthy middle-aged and elderly persons; the release also contains brain-injured patients (title)."
+    "The related healthy-volunteer paper (doi:10.1186/s40001-025-02597-1) reports 44 healthy middle-aged and elderly persons; the release also contains brain-injured patients (title)."
   ],
   "not_converted_note": "Not converted: the Homer procResult/procInput/userdata of each .nirs file (processed output), the MNI channel coordinates (mni.mat, Channel.mat, MNI*.xlsx), activation maps (*.nii) and group averages (alldcAvg.mat, mean_Oxy_Hb.mat); the census position class (MNI) refers to these files, not to optodes.tsv, which holds the 2-D layout of the .nirs files.",
   "known_gaps": [
     "tasks per the paper: DCT (digital cancellation test), PASAT (paced auditory serial addition test), Stroop colour-word test (folder spelled Stoop), TMT (trail making test)",
-    "trial_type condition_1/condition_2 are the two unnamed Homer stimulus columns; the release does not define them (in TMT recordings condition_2 follows condition_1 by 30 s three times; in PASAT one pair 150 s apart)",
-    "subject grouping across the four task folders needs a person key that is not part of this release; until then each recording is a separate subject"
+    "trial_type labels are one-based stimulus column indices with unspecified meanings",
+    "subject grouping across the four task folders needs a person key that is not part of this release; until then each recording occupies a separate folder"
   ]
 }
 ```

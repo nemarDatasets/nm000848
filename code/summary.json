@@ -5,7 +5,7 @@
   "n_selected": 325,
   "n_ok": 325,
   "n_fail": 0,
-  "subjects": 325,
+  "recording_folders": 325,
   "hours": 29.467,
   "rt_all": true,
   "converter_commit": "ca02b73ce3"

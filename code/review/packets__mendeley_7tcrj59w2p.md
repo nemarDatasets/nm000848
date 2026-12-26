@@ -1,3 +1,5 @@
+> Historical conversion review. See the root README.md for the current task labels, group counts, event codes and study scope. Folder counts refer to recordings.
+
 # Review packet: mendeley_7tcrj59w2p
 
 - cid: mendeley:7tcrj59w2p | family: homer_nirs | census format: nirs | device: unknown | licence: CC-BY-4.0 | census hours 29.47 | census participants 87
@@ -47,14 +49,14 @@
  },
  "files": 1959,
  "bytes": 992076316,
- "subjects": 325,
+ "recording_folders": 325,
  "hours": 29.467,
  "verdict": "GATE_OK",
  "reasons": []
 }
 ```
 ## Conversion report summary
-- selected format nirs; formats seen {'nirs': 325, 'duplicates_by_fingerprint': 0, 'added_from_listing': 0, 'listing_copies': 0}; selected 325; ok 325; fail 0; subjects 325 (census measured unknown); hours 29.467; subject rules {'auto:folder': 325}
+- selected format nirs; formats seen {'nirs': 325, 'duplicates_by_fingerprint': 0, 'added_from_listing': 0, 'listing_copies': 0}; selected 325; ok 325; fail 0; recording folders 325 (census measured unknown); hours 29.467; subject rules {'auto:folder': 325}
 - errors: 0
 - first and last recordings (of 325):
   - {"bids": "sub-p001/nirs/sub-p001_task-DCT_nirs.snirf", "n_times_src": 3435, "n_times_out": 3435, "n_ch_src": 96, "data_exact": true, "time_equal": true, "events_src": 6, "events_tsv": 6, "events_from": "reader_stim", "fs": 11.0, "duration_s": 312.273, "pos_dim": 2, "mne_ok": true, "notes": ["Homer .nirs MATLAB v5", "aux channels in the source (.nirs aux) are not converted", "procResult (processed output) in the source is not converted"], "types": {"NIRSCWAMPLITUDE": 96}}
@@ -364,11 +366,11 @@ The study is clinical research and presents new information about patients with 
 - Creators (repository metadata): ding, Ashely; Zhang, Yiru; Xie, Youshu; He, Yongzhi; Wang, Yunyun; Lu, Jiachun; Pang, Rizhao; Yang, Ya; Wang, Wenchun; Chen, Zhesi
 - Publication year: 2025
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1186/s40001-025-02597-1 (Cortical activation and functional connectivity during different attention tasks using functional near-infrared spectroscopy in middle-aged and elderly people) [paper link (confirmed, repo;title)]
+- Related healthy-volunteer paper: doi:10.1186/s40001-025-02597-1 (Cortical activation and functional connectivity during different attention tasks using functional near-infrared spectroscopy in middle-aged and elderly people)
 
 ## Contents of this copy
 
-- Recordings converted: 325 of 325 selected (nirs files in the release); subjects: 325; total duration: 29.467 h.
+- Recordings converted: 325 of 325 selected (nirs files in the release); recording folders: 325; total duration: 29.467 h.
 - fNIRS recording files found by the census, by format: {'nirs': 325}. Only the nirs files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'mat': 14, 'nii': 13, 'xlsx': 8}. They stay available from the source repository.
 - Not converted: the Homer procResult/procInput/userdata of each .nirs file (processed output), the MNI channel coordinates (mni.mat, Channel.mat, MNI*.xlsx), activation maps (*.nii) and group averages (alldcAvg.mat, mean_Oxy_Hb.mat); the census position class (MNI) refers to these files, not to optodes.tsv, which holds the 2-D layout of the .nirs files.
@@ -379,10 +381,10 @@ The study is clinical research and presents new information about patients with 
 
 ## Participants
 
-- participants.tsv lists the 325 converted subjects. Columns group come from the source participants.tsv or the recording file headers (83 subjects).
+- participants.tsv lists the 325 task recordings. Group labels come from DCT subfolders (83 recordings).
 - Group (BI = brain-injured, HC = healthy control) is taken from the DCT folder of the release; subjects without a DCT recording have group n/a.
-- The linked paper (doi:10.1186/s40001-025-02597-1) reports 44 healthy middle-aged and elderly persons; the release also contains brain-injured patients (title).
-- Census value, population: Brain injury, healthy controls (source: paper (gold)).
+- The related healthy-volunteer paper (doi:10.1186/s40001-025-02597-1) reports 44 healthy middle-aged and elderly persons; the release also contains brain-injured patients (title).
+- Census value, population: Brain injury, healthy controls.
 
 ## Conversion
 
@@ -395,7 +397,7 @@ The study is clinical research and presents new information about patients with 
 
 ## Known issues
 
-- participants.tsv has one row per recording, not per person: the release names each recording folder with personal identifiers, which this copy does not use, so the recordings of one person in the four task folders are separate subjects (325 subjects; the census estimates 87 persons). Within-person analyses across tasks are not possible with this copy.
+- participants.tsv has one row per recording, not per person: the release names each recording folder with personal identifiers, which this copy does not use, so the recordings of one person in the four task folders occupy separate folders (325 recording folders; the census estimates 87 persons). Within-person analyses across tasks are not possible with this copy.
 - Group (BI = brain-injured, HC = healthy control) is known only for the DCT recordings; it is n/a for the other recordings.
 - The intensity unit is not stated (channels.tsv units n/a).
 
@@ -411,8 +413,8 @@ The study is clinical research and presents new information about patients with 
 ## Known gaps
 
 - tasks per the paper: DCT (digital cancellation test), PASAT (paced auditory serial addition test), Stroop colour-word test (folder spelled Stoop), TMT (trail making test).
-- trial_type condition_1/condition_2 are the two unnamed Homer stimulus columns; the release does not define them (in TMT recordings condition_2 follows condition_1 by 30 s three times; in PASAT one pair 150 s apart).
-- subject grouping across the four task folders needs the person key from the source file names (see review NEEDS_CODE-1); until then each recording is a separate subject.
+- trial_type labels are one-based stimulus column indices with unspecified meanings.
+- Cross-task pairing is unavailable. Each folder indexes one recording.
 
 
 ```

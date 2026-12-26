@@ -8,9 +8,14 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "One-based column index in the Homer stimulus matrix. Behavioural meanings are unspecified.",
+    "Levels": {
+      "condition_1": "Pulse in stimulus column 1",
+      "condition_10": "Pulse in stimulus column 10",
+      "condition_2": "Pulse in stimulus column 2"
+    }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Nonzero value of the Homer stimulus pulse."
   }
 }

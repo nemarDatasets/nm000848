@@ -16265,7 +16265,7 @@
   "subject_rules": {
     "auto:folder": 325
   },
-  "subjects": 325,
+  "recording_folders": 325,
   "subjects_census": "unknown",
   "subjects_expected": null,
   "hours": 29.467,

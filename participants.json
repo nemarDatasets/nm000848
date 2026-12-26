@@ -1,8 +1,12 @@
 {
   "participant_id": {
-    "Description": "Sequential de-identified BIDS label for one recording, not one person"
+    "Description": "Sequential identifier for one task recording. Multiple recordings may come from the same person. Labels cannot be paired across tasks."
   },
   "group": {
-    "Description": "Group as given in the source"
+    "Description": "Group from the DCT source subfolder. Other tasks have n/a because the source did not separate groups.",
+    "Levels": {
+      "BI": "Brain injury",
+      "HC": "Healthy control"
+    }
   }
 }

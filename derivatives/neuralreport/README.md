@@ -6,11 +6,11 @@ Automated signal quality and feasibility summary for `The characteristics of cor
 - **Modality**: FNIRS
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study(fnirs)
-- **Recording-level `sub-*` folders**: 325 (one folder per recording, not per person; about 87 estimated individuals)
+- **Recording folders analyzed**: 325
 - **Recordings Loaded**: 325 / 325
 - **Total Recording Duration**: 29.4666 hours
 - **Sampling Frequencies (Hz)**: 11.0
 - **Channel Counts**: {'min': 96, 'max': 96, 'median': 96.0, 'unique': [96]}
-- **Bad Channel Fraction**: 0.0004
+- **Bad Channel Fraction**: 0.0008
 
-The QC status covers file loading, channel counts, sampling rate and channel quality. The scored signal check was not completed, because the stimulus events are unnamed codes; the figures in `report.html` use the first 3 recording folders.
+Each folder indexes one task recording. The number of distinct people is unverified. File loading and channel checks passed. The report used three recording folders for its figures and did not produce a scored signal check.

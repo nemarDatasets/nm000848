@@ -1,11 +1,12 @@
 # code/ of this NEMAR release
 
 - conversion/scripts/: the fnirs_bids converter from commit ca02b73ce3 (the commit that wrote this tree; paths and personal details have since been removed; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/mendeley_7tcrj59w2p.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
+- conversion/inputs/: plan_row.json records the conversion plan. Its participant count is an estimate.
 - conversion/run.sh: the command used for the conversion, for reference. It needs a local copy of the source release and the census_row.json input, which is not included here, so it does not run from this repository alone.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
 - summary.json: conversion summary written by the converter.
-- Left out by the privacy screen (4 files): code/review/verify__mendeley_7tcrj59w2p.md (forbidden_token); code/review/verify__mendeley_7tcrj59w2p.md (forbidden_token); code/conversion/inputs/census_measure.json (date,forbidden_token); code/conversion/inputs/census_row.json (date,forbidden_token)
+
+The review files describe earlier conversion stages. The task labels and DCT groups were subsequently added. Counts of subject folders in converter output refer to task recordings. The conversion cannot link recordings across tasks. See the root README.md for current scope and source attribution. The original census and verification inputs are excluded for privacy.
