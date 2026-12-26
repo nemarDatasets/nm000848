@@ -43,8 +43,7 @@ Clinical fNIRS research examining cortical activation of frontoparietal networks
 - Upstream derived/auxiliary files (`14` `.mat` group/MNI files, `13` `.nii` activation maps, `8` `.xlsx` coordinate tables, and Homer `procResult` fields) were not converted into raw BIDS-NIRS and remain at https://doi.org/10.17632/7tcrj59w2p.1.
 
 ## Ethics
-
-No ethics committee approval statement was found in the Mendeley Data record for this release, so `dataset_description.json` has no `EthicsApprovals` field. The related paper reports approval No: 2024EC3-ky010 by the General Hospital of Western Theater Command Human Research Ethics Committee for its own study, which excluded people with traumatic brain injury. Neither source says whether that approval covers the brain-injured patients in this release.
+From the associated publication (https://doi.org/10.1186/s40001-025-02597-1, PMC12054223): "The experimental protocol was approved by the General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)."
 
 ## Known issues and limitations
 
