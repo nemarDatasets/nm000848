@@ -1,3 +1,7 @@
+1.0.10	2026-12-26
+	- Marked 26 flat/partial-flat SNIRF channels as status=bad (with status_description) across 6 *_channels.tsv files: sub-p072_task-DCT, sub-p084_task-PASAT, sub-p126_task-PASAT, sub-p139_task-PASAT, sub-p223_task-Stoop, and sub-p304_task-TMT.
+	- dataset_description.json: qualified EthicsApprovals to state it is reported for the related publication (doi:10.1186/s40001-025-02597-1, healthy participants) whose link to this brain-injured cohort is unconfirmed, matching README.md.
+
 1.0.9	2026-12-26
 	- README: scoped the ethics statement: the related paper covers healthy participants, and the trial registration it cites (ChiCTR2400087755) covers brain-injured and control groups.
 	- dataset_description.json: EthicsApprovals is now the full sentence quoted from the related paper; added the trial registration link.
