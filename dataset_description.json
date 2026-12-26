@@ -17,7 +17,8 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.17632/7tcrj59w2p.1",
-    "https://doi.org/10.1186/s40001-025-02597-1"
+    "https://doi.org/10.1186/s40001-025-02597-1",
+    "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2400087755"
   ],
   "GeneratedBy": [
     {
@@ -35,8 +36,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (doi:10.17632/7tcrj59w2p.1).",
-  "Version": "1.0.8",
+  "Version": "1.0.9",
   "EthicsApprovals": [
-    "General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)"
+    "The experimental protocol was approved by the General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)."
   ]
 }

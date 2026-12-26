@@ -13,7 +13,8 @@ Clinical fNIRS research examining cortical activation of frontoparietal networks
 - **Dataset authors**: ding, Ashely; Zhang, Yiru; Xie, Youshu; He, Yongzhi; Wang, Yunyun; Lu, Jiachun; Pang, Rizhao; Yang, Ya; Wang, Wenchun; Chen, Zhesi
 - **Upstream repository**: Mendeley Data (`mendeley:7tcrj59w2p`, Version `1`)
 - **Upstream dataset DOI**: https://doi.org/10.17632/7tcrj59w2p.1
-- **Related paper**: https://doi.org/10.1186/s40001-025-02597-1 (*European Journal of Medical Research*, 2025), by an overlapping author group using the same four attention tasks. It reports 44 enrolled and 34 analysed middle-aged and elderly people and excluded people with traumatic brain injury, so it does not describe the brain-injured patients in this release. The Mendeley record does not link to a paper.
+- **Related paper**: https://doi.org/10.1186/s40001-025-02597-1 (*European Journal of Medical Research*, 2025), by an overlapping author group using the same four attention tasks. It reports 44 enrolled and 34 analysed healthy middle-aged and elderly people and excluded people with traumatic brain injury, so its results do not describe the brain-injured patients in this release. The Mendeley record does not link to a paper.
+- **Related trial registration**: ChiCTR2400087755 (https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2400087755), cited by that paper. It registers a case-control study of attention disorders with a brain injury (BI) group and a control group at the General Hospital of Western Theater Command, and its outcomes include the cancellation, Stroop, trail making and PASAT tests and fNIRS measures. The Mendeley record does not cite the registration; the match rests on the shared hospital, author group, groups and tasks.
 - **Licence**: `CC-BY-4.0` (full official legal text in `LICENSE`)
 - **Ethics**: see the Ethics section below
 
@@ -43,7 +44,10 @@ Clinical fNIRS research examining cortical activation of frontoparietal networks
 - Upstream derived/auxiliary files (`14` `.mat` group/MNI files, `13` `.nii` activation maps, `8` `.xlsx` coordinate tables, and Homer `procResult` fields) were not converted into raw BIDS-NIRS and remain at https://doi.org/10.17632/7tcrj59w2p.1.
 
 ## Ethics
-From the associated publication (https://doi.org/10.1186/s40001-025-02597-1, PMC12054223): "The experimental protocol was approved by the General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)."
+
+The related paper (https://doi.org/10.1186/s40001-025-02597-1, PMC12054223) states: "The experimental protocol was approved by the General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)." It also states: "This study has obtained informed consent from all participants regarding the collection and publication of trial data."
+
+The paper itself covers healthy participants. It gives its trial registration as ChiCTR2400087755, whose registry entry (https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2400087755) covers both a brain injury (BI) group and a control group and lists the ethics review status as "Approved".
 
 ## Known issues and limitations
 
