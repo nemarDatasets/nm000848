@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "description": "Continuous-wave fNIRS recordings of cortical activation and functional connectivity in frontoparietal networks during four attention tasks (digital cancellation, PASAT, Stroop, trail making) in brain-injured patients and healthy controls. The BIDS-NIRS release contains 325 task recordings (SNIRF, 11 Hz, 96 channels at 730 and 850 nm) from an estimated 87 individuals. It was converted from a public Mendeley Data deposit.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 11 Hz with 48 source-detector pairs at 730 and 850 nm during the DCT, PASAT, Stroop and TMT attention tasks. Upstream Homer .nirs files were converted to SNIRF without filtering or resampling, with stimulus onsets exported as events.",
+  "description": "Raw BIDS-NIRS release of 325 continuous-wave fNIRS attention-task recordings from people with brain injury and healthy controls. Tasks are the digital cancellation test, paced auditory serial addition test, Stroop colour-word test and trail making test. Each recording has 96 optical channels (48 source–detector pairs at 730 and 850 nm) sampled at 11 Hz. Participant identity across recordings could not be verified, so recordings should not be treated as independent subjects.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 48 source–detector pairs at 730 and 850 nm and sampled at 11 Hz during four attention tasks (DCT, PASAT, Stroop, TMT). Homer .nirs files were converted to SNIRF/BIDS-NIRS without filtering, resampling, cropping or rescaling. Events were derived from nonzero entries of the Homer stimulus matrix.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,21 +26,19 @@
       "term": "attention"
     },
     {
-      "term": "Brain Injuries",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001930"
+      "term": "brain injury"
     },
     {
       "term": "functional connectivity"
-    },
-    {
-      "term": "frontoparietal network"
     },
     {
       "term": "Stroop test"
     },
     {
       "term": "trail making test"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -84,5 +82,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b6141a6b8735378d205b333ae9ae82144815c1f6859b4709b0087a4cdbd0ec78"
+  "source_hash": "75262eb57365f1deff4a6091e4589a397902f4bc74ef06514ca395914b7d253f"
 }
