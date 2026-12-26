@@ -5,10 +5,7 @@
 	- Clarified the recording-level index and group counts in README.md, participants.json and conversion notes. The number of people remains an estimate.
 	- Cited Mendeley Data version 1 (10.17632/7tcrj59w2p.1) directly and removed the healthy-volunteer study approval from dataset metadata.
 	- Documented all five stimulus codes and regenerated NeuralReport after channel quality annotations changed.
-
-1.0.11	2026-12-26
-	- Rebuilt all 325 SNIRF files from scratch in h5py w-mode to set /nirs/metaDataTags/SubjectID to BIDS sub-<label> (e.g. sub-p001) and placeholder MeasurementDate=1985-01-01 / MeasurementTime=00:00:00.
-	- Updated dataset_description.json EthicsApprovals phrasing (No: 2024EC3-ky010, related publication doi:10.1186/s40001-025-02597-1).
+	- Rebuilt all 325 SNIRF files from scratch in h5py w-mode to set /nirs/metaDataTags/SubjectID to BIDS sub-<label> (e.g. sub-p001) and placeholder MeasurementDate=1985-01-01 / MeasurementTime=00:00:00 (uploaded and size-checked on nemar-s3).
 
 1.0.10	2026-12-26
 	- Marked 26 flat/partial-flat SNIRF channels as status=bad (with status_description) across 6 *_channels.tsv files: sub-p072_task-DCT, sub-p084_task-PASAT, sub-p126_task-PASAT, sub-p139_task-PASAT, sub-p223_task-Stoop, and sub-p304_task-TMT.
