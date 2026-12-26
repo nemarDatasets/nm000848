@@ -1,3 +1,6 @@
+1.0.12	2026-12-26
+	- Marked 717 additional channels across 103 recordings as bad where at least half the samples equal the channel minimum or maximum. Added the criterion to README.md and refreshed NeuralReport. Clarified recording counts in the conversion QC notes. The recordings are unchanged.
+
 1.0.11	2026-12-26
 	- Clarified the recording-level index and group counts in README.md, participants.json and conversion notes. The number of people remains an estimate.
 	- Cited Mendeley Data version 1 (10.17632/7tcrj59w2p.1) directly and removed the healthy-volunteer study approval from dataset metadata.

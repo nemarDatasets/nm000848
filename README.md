@@ -29,7 +29,7 @@ The 1,641 events mark nonzero entries in the Homer stimulus matrix. Each `condit
 
 ## Quality control
 
-The channel tables flag 26 flat or partially flat channels across six recordings. The [NeuralReport summary](derivatives/neuralreport/README.md) covers all 325 recordings. The [HTML report](derivatives/neuralreport/report.html) uses a subset for its figures. The conversion and processing scripts are described in [code/README](code/README).
+The channel tables flag 26 flat or partially flat channels across six recordings. A further 717 channels in 103 recordings are marked bad because at least half of their samples equal the observed channel minimum. Together these checks flag 743 of 31,200 channels across 105 recordings. These flags describe the signal distribution and do not establish the cause. The [NeuralReport summary](derivatives/neuralreport/README.md) covers all 325 recordings. The [HTML report](derivatives/neuralreport/report.html) uses a subset for its figures. The conversion and processing scripts are described in [code/README](code/README).
 
 ## Ethics
 

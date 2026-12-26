@@ -36,7 +36,7 @@ S15_D1 730	NIRSCWAMPLITUDE	S15	D1	730.0	n/a	good	n/a
 S15_D12 730	NIRSCWAMPLITUDE	S15	D12	730.0	n/a	good	n/a
 S16_D6 730	NIRSCWAMPLITUDE	S16	D6	730.0	n/a	bad	partial-flat signal (53% of 1s windows constant)
 S17_D6 730	NIRSCWAMPLITUDE	S17	D6	730.0	n/a	bad	partial-flat signal (66% of 1s windows constant)
-S17_D16 730	NIRSCWAMPLITUDE	S17	D16	730.0	n/a	good	n/a
+S17_D16 730	NIRSCWAMPLITUDE	S17	D16	730.0	n/a	bad	At least half of samples equal the observed channel minimum
 S18_D14 730	NIRSCWAMPLITUDE	S18	D14	730.0	n/a	good	n/a
 S19_D14 730	NIRSCWAMPLITUDE	S19	D14	730.0	n/a	good	n/a
 S19_D16 730	NIRSCWAMPLITUDE	S19	D16	730.0	n/a	good	n/a
