@@ -1,3 +1,6 @@
+1.0.14	2026-12-27
+	- Clarified in README.md that the repeated-extremum channel quality check tested both the channel minimum and maximum, matching CHANGES 1.0.12 (all 717 flagged channels across 103 recordings hit the channel minimum).
+
 1.0.13	2026-12-27
 	- Added verified EthicsApprovals and companion preprint DOI (https://doi.org/10.21203/rs.3.rs-5817305/v1; General Hospital of Western Theater Command Human Research Ethics Committee, No: 2024EC3-ky010) to dataset_description.json, ReferencesAndLinks, and README.md.
 
