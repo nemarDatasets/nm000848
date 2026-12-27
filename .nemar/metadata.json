@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "description": "Raw BIDS-NIRS release of 325 continuous-wave fNIRS recordings acquired during four attention tasks (digital cancellation, PASAT, Stroop, trail making) in people with brain injury and healthy controls. The data support investigation of cortical activation and functional connectivity during attention tasks. Each recording has 96 optical channels (48 source-detector pairs at 730 and 850 nm) sampled at 11 Hz, converted from Homer .nirs files to SNIRF.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 48 source-detector pairs at 730 and 850 nm and 11 Hz sampling while participants performed the digital cancellation test, PASAT, Stroop colour-word test, and trail making test. Homer .nirs files were converted to SNIRF without filtering, resampling, or rescaling. Events derive from nonzero entries in the Homer stimulus matrix.",
+  "description": "Raw BIDS-NIRS release of 325 continuous-wave fNIRS recordings acquired during four attention tasks (digital cancellation, paced auditory serial addition, Stroop colour-word, and trail making) in people with brain injury and healthy controls. Each recording has 96 optical intensity channels (48 source-detector pairs at 730 and 850 nm) sampled at 11 Hz. The release was converted from Homer .nirs files to SNIRF. The same person may appear in several recordings, and the exact number of individuals is unverified.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 48 source-detector pairs at 730 and 850 nm and sampled at 11 Hz while participants performed the digital cancellation test, PASAT, Stroop test and trail making test. Homer .nirs recordings were converted to SNIRF without filtering, resampling, cropping or rescaling. Events were taken from nonzero entries in the Homer stimulus matrix. Channels were flagged for quality using flat-signal and repeated-extremum checks.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6a185e029230b53f3e74603c546bce16cebc1c047d88598a4b9df93493cfed6f"
+  "source_hash": "fd01cd10b7d6366e266a09798fdc3dad3fdb483940a371ed54fd91245af85e89"
 }
