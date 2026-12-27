@@ -33,4 +33,8 @@ The channel tables flag 26 flat or partially flat channels across six recordings
 
 ## Ethics
 
-The [related attention study](https://doi.org/10.1186/s40001-025-02597-1) describes healthy volunteers and explicitly excludes traumatic brain injury and stroke. Its approval and consent statements apply to that study. Coverage of the recordings in this release requires confirmation from the data creators.
+From the companion preprint (Ding et al., 2025, https://doi.org/10.21203/rs.3.rs-5817305/v1):
+
+> "Ethical approval: The experimental protocol was approved by the General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)."
+
+The preprint also states: "This study has obtained informed consent from all participants."
