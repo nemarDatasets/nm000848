@@ -12,7 +12,7 @@
   "Cross-task pairing is unavailable. Each folder indexes one recording"
  ],
  "known_issues": [
-  "participants.tsv has one row per recording, not per person: the release names each recording folder with personal identifiers, which this copy does not use, so the recordings of one person in the four task folders occupy separate folders (325 recording folders; the census estimates 87 persons). Within-person analyses across tasks are not possible with this copy",
+  "participants.tsv has one row per recording, not per person: the recordings of one person in the four tasks occupy separate folders (325 recording folders; the census estimates 87 persons). Within-person analyses across tasks are not possible with this copy",
   "Group (BI = brain-injured, HC = healthy control) is known only for the DCT recordings; it is n/a for the other recordings",
   "The intensity unit is not stated (channels.tsv units n/a)"
  ],

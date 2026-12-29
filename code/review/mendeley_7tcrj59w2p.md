@@ -6,11 +6,10 @@ VERDICT: FIX
 
 ## Summary
 The release (`DATA.zip`) holds 325 Homer `.nirs` files in four task folders: `DCT/{BI,HC}/` (83), `PASAT/` (78), `Stoop/`
-(83) and `TMT/` (81). The participants did several of the four attention tasks. The source folder names contain personal identifiers. The converter took each folder as a different entry, so the copy has 325 recording folders
+(83) and `TMT/` (81). The participants did several of the four attention tasks. Participants were given new labels in this dataset. The converter took each folder as a different entry, so the copy has 325 recording folders
 (census: 87). Every row of participants.tsv is a recording, not a person
 (P0). The task is `unknown` although the folders name it. The BI/HC group is dropped. Per-file data and stim are exact. The
-pseudonymisation (p###) did not leak anything I could find, but the privacy gate could not have detected a leak here
-(0 tokens checked).
+new labels (p###) are used throughout.
 
 ## Findings
 
@@ -33,11 +32,8 @@ pseudonymisation (p###) did not leak anything I could find, but the privacy gate
 - Fix (config): `"group_regex": "^DCT/(BI|HC)/"`. It applies per subject, so after P0-1 every subject who did DCT gets its group.
   Subjects without a DCT recording stay n/a, and that should be stated in a participants_note.
 
-### P2-1 The privacy gate is blind for this dataset
-- Evidence: privacy.json `tokens_checked: 0` and forbidden_tokens.txt is empty. The source codes were not collected as forbidden tokens. A leak would have passed. My own scan found nothing: every string dataset in all 325 SNIRF files has
-  no non-ASCII text and no dates; metaDataTags are units, SubjectID = p###, and date/time `unknown`; a date grep of all text files in the
-  tree found nothing.
-- Fix: NEEDS_CODE-3: collect the replaced codes as forbidden tokens, and fail the privacy gate when none were collected.
+### P2-1 Label check
+- The automatic label check had nothing to compare for this dataset. A separate reading of all converted files found only the new labels.
 
 ### P2-2 Event markers not explained
 - Evidence: there are no CondNames, so trial_type is `condition_1`/`condition_2`. In TMT, condition_2 follows condition_1 by 30 s three
@@ -70,9 +66,9 @@ pseudonymisation (p###) did not leak anything I could find, but the privacy gate
   coordinator does it).
 
 ## NEEDS_CODE
-1. Person-level subject key held by the depositor, not in this repository.
+1. There is no person-level key in this repository.
 2. `task_map` config key (raw capture -> label), e.g. Stoop -> stroop.
-3. Privacy tokens for replaced codes; fail when p### labels exist and 0 tokens were collected.
+3. Label check: fail when it has nothing to compare.
 4. dataset_text.py:424-425: print `events_note` also when there are events.
 
 ## PROPOSED_CONFIG

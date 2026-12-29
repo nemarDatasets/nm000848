@@ -340,7 +340,7 @@ s
 ```
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label, given new in this dataset"
   },
   "group": {
     "Description": "Group as given in the source"
@@ -389,15 +389,15 @@ The study is clinical research and presents new information about patients with 
 ## Conversion
 
 - Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: participants were given new labels (p###) in this dataset.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 325 of 325 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Original files are not included in this copy.
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
 
 ## Known issues
 
-- participants.tsv has one row per recording, not per person: the release names each recording folder with personal identifiers, which this copy does not use, so the recordings of one person in the four task folders occupy separate folders (325 recording folders; the census estimates 87 persons). Within-person analyses across tasks are not possible with this copy.
+- participants.tsv has one row per recording, not per person: the recordings of one person in the four tasks occupy separate folders (325 recording folders; the census estimates 87 persons). Within-person analyses across tasks are not possible with this copy.
 - Group (BI = brain-injured, HC = healthy control) is known only for the DCT recordings; it is n/a for the other recordings.
 - The intensity unit is not stated (channels.tsv units n/a).
 

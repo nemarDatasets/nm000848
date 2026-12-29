@@ -1,6 +1,6 @@
 # code/ of this NEMAR release
 
-- conversion/scripts/: the fnirs_bids converter from commit ca02b73ce3 (the commit that wrote this tree; paths and personal details have since been removed; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/mendeley_7tcrj59w2p.json when one was used).
+- conversion/scripts/: the fnirs_bids converter from commit ca02b73ce3 (the commit that wrote this tree; paths have since been removed; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/mendeley_7tcrj59w2p.json when one was used).
 - conversion/inputs/: plan_row.json records the conversion plan. Its participant count is an estimate.
 - conversion/run.sh: the command used for the conversion, for reference. It needs a local copy of the source release and the census_row.json input, which is not included here, so it does not run from this repository alone.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.

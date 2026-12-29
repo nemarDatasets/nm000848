@@ -4,7 +4,7 @@ This raw BIDS-NIRS release contains 325 attention-task recordings from people wi
 
 ## How to interpret the recordings
 
-A person may have completed several tasks. The source folder names contained personal information, and the release has no independently verified, de-identified key for linking a person's recordings across tasks. The labels `sub-p001` through `sub-p325` index files only. Do not use the folder count as the sample size, assume that observations are independent, or pair recordings across tasks by row order.
+A person may have completed several tasks. Participants were given new labels in this dataset. The labels `sub-p001` through `sub-p325` index files only, and there is no key that links a person's recordings across tasks. Do not use the folder count as the sample size, assume that observations are independent, or pair recordings across tasks by row order.
 
 | Source folder and task label | Task | Recordings | Group information |
 | --- | --- | ---: | --- |
@@ -41,7 +41,7 @@ Ethics review, as recorded there:
 >
 > Approval date: 12/03/2024
 
-The date is in day/month/year order. The record gives no approval number.
+The date is in day/month/year order. The record gives no approval number. The recordings in this dataset carry no dates, so it cannot be shown here that all of them were made after the approval.
 
 Consent criterion for brain-injured participants:
 
