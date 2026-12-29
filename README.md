@@ -30,11 +30,3 @@ The 1,641 events mark nonzero entries in the Homer stimulus matrix. Each `condit
 ## Quality control
 
 The channel tables flag 26 flat or partially flat channels across six recordings. A further 717 channels in 103 recordings are marked bad by a repeated-extremum check that tested both the observed channel minimum and maximum (at least half of samples equal to either the channel minimum or maximum; all 717 flagged channels hit the channel minimum). Together these checks flag 743 of 31,200 channels across 105 recordings. These flags describe the signal distribution and do not establish the cause. The [NeuralReport summary](derivatives/neuralreport/README.md) covers all 325 recordings. The [HTML report](derivatives/neuralreport/report.html) uses a subset for its figures. The conversion and processing scripts are described in [code/README](code/README).
-
-## Ethics
-
-From the companion preprint (Ding et al., 2025, https://doi.org/10.21203/rs.3.rs-5817305/v1):
-
-> "Ethical approval: The experimental protocol was approved by the General Hospital of Western Theater Command Human Research Ethics Committee (No: 2024EC3-ky010)."
-
-The preprint also states: "This study has obtained informed consent from all participants."

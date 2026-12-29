@@ -1,3 +1,6 @@
+1.0.15	2026-12-29
+	- Removed the ethics approval and consent quotation, and its preprint link, from README.md and dataset_description.json. That preprint studied healthy adults and excluded people with brain injury, so it does not document approval for this dataset.
+
 1.0.14	2026-12-27
 	- Clarified in README.md that the repeated-extremum channel quality check tested both the channel minimum and maximum, matching CHANGES 1.0.12 (all 717 flagged channels across 103 recordings hit the channel minimum).
 
