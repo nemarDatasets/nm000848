@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "description": "Raw BIDS-NIRS release of 325 continuous-wave fNIRS recordings acquired during four attention tasks (digital cancellation, paced auditory serial addition, Stroop colour-word, and trail making) in people with brain injury and healthy controls. Each recording has 96 optical intensity channels (48 source-detector pairs at 730 and 850 nm) sampled at 11 Hz. The release was converted from Homer .nirs files to SNIRF. The same person may appear in several recordings, and the exact number of individuals is unverified.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 48 source-detector pairs at 730 and 850 nm and sampled at 11 Hz while participants performed the digital cancellation test, PASAT, Stroop test and trail making test. Homer .nirs recordings were converted to SNIRF without filtering, resampling, cropping or rescaling. Events were taken from nonzero entries in the Homer stimulus matrix. Channels were flagged for quality using flat-signal and repeated-extremum checks.",
+  "description": "Raw fNIRS recordings of attention-task performance in people with brain injury and healthy controls, converted to BIDS-NIRS from a Mendeley Data release. The dataset contains 325 continuous-wave recordings (96 channels, 730 and 850 nm, 11 Hz) from four tasks: digital cancellation, paced auditory serial addition, Stroop colour-word, and trail making. Recordings are indexed per file rather than per person, so the number of individuals is unverified, and only the digital cancellation task separates brain-injured from control participants.",
+  "methods_description": "Continuous-wave fNIRS with 48 source-detector pairs (96 intensity channels at 730 and 850 nm) sampled at 11 Hz during four attention tasks. Homer .nirs files were converted to SNIRF without filtering, resampling, or rescaling. Events were derived from nonzero entries in the Homer stimulus matrix, and channel-level quality flags were computed.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,14 +23,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+      "term": "attention"
     },
     {
       "term": "brain injury"
@@ -43,6 +36,9 @@
     },
     {
       "term": "trail making test"
+    },
+    {
+      "term": "cortical activation"
     }
   ],
   "related_identifiers": [
@@ -60,11 +56,6 @@
       "identifier": "https://nemar.org/dataset/nm000848",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21203/rs.3.rs-5817305/v1",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -86,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "fd01cd10b7d6366e266a09798fdc3dad3fdb483940a371ed54fd91245af85e89"
+  "source_hash": "db36ee7ee7d10f12fc626ed27e3ff4bf39657ec9b01a3d6939fa99cc5bd7fb5e"
 }
