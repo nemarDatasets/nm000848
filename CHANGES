@@ -1,3 +1,7 @@
+1.0.16	2026-12-29
+	- Added an Ethics section to README.md and EthicsApprovals to dataset_description.json. They quote the ethics review status and the consent criteria for brain-injured and healthy participants from trial registration ChiCTR2400087755, and README.md states how the registration was matched to this dataset.
+	- Removed references to unrelated dataset accessions from two comments in code/pipeline.
+
 1.0.15	2026-12-29
 	- Removed the ethics approval and consent quotation, and its preprint link, from README.md and dataset_description.json. That preprint studied healthy adults and excluded people with brain injury, so it does not document approval for this dataset.
 

@@ -30,3 +30,25 @@ The 1,641 events mark nonzero entries in the Homer stimulus matrix. Each `condit
 ## Quality control
 
 The channel tables flag 26 flat or partially flat channels across six recordings. A further 717 channels in 103 recordings are marked bad by a repeated-extremum check that tested both the observed channel minimum and maximum (at least half of samples equal to either the channel minimum or maximum; all 717 flagged channels hit the channel minimum). Together these checks flag 743 of 31,200 channels across 105 recordings. These flags describe the signal distribution and do not establish the cause. The [NeuralReport summary](derivatives/neuralreport/README.md) covers all 325 recordings. The [HTML report](derivatives/neuralreport/report.html) uses a subset for its figures. The conversion and processing scripts are described in [code/README](code/README).
+
+## Ethics
+
+The study of brain-injured patients and controls is registered as ChiCTR2400087755, "Analysis of the characteristics and influencing factors of attention disorders in patients with brain injury". The [WHO trial registry record](https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2400087755) names The General Hospital of Western Theater Command as sponsor and lists a brain injury group and a control group.
+
+Ethics review, as recorded there:
+
+> Status: Approved
+>
+> Approval date: 12/03/2024
+
+The date is in day/month/year order. The record gives no approval number.
+
+Consent criterion for brain-injured participants:
+
+> Voluntarily participate in and cooperate with the examination, and the subject/family members sign an informed consent form.
+
+Consent criterion for healthy participants:
+
+> Voluntarily participate and cooperate with the examination, and the subject/family members sign the informed consent form.
+
+The Mendeley Data record does not cite this registration. It was matched to this dataset by its two groups, its four attention tests (cancellation, Stroop, trail making and paced auditory serial addition), its fNIRS outcomes and its public contact, Wang Wenchun, who is also a dataset creator.

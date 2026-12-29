@@ -16,7 +16,8 @@
     "Chen, Zhesi"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17632/7tcrj59w2p.1"
+    "https://doi.org/10.17632/7tcrj59w2p.1",
+    "https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2400087755"
   ],
   "GeneratedBy": [
     {
@@ -34,5 +35,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (doi:10.17632/7tcrj59w2p.1).",
-  "Version": "1.0.15"
+  "Version": "1.0.16",
+  "EthicsApprovals": [
+    "Trial registration ChiCTR2400087755 (sponsor: The General Hospital of Western Theater Command; brain injury group and control group). Ethics review status: Approved; approval date: 12/03/2024 (day/month/year). Consent criterion for brain-injured participants: \"Voluntarily participate in and cooperate with the examination, and the subject/family members sign an informed consent form.\" Source: https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2400087755"
+  ]
 }
