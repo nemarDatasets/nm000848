@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study",
-  "description": "Raw fNIRS recordings of attention-task performance in people with brain injury and healthy controls, converted to BIDS-NIRS from a Mendeley Data release. The dataset contains 325 continuous-wave recordings (96 channels, 730 and 850 nm, 11 Hz) from four tasks: digital cancellation, paced auditory serial addition, Stroop colour-word, and trail making. Recordings are indexed per file rather than per person, so the number of individuals is unverified, and only the digital cancellation task separates brain-injured from control participants.",
-  "methods_description": "Continuous-wave fNIRS with 48 source-detector pairs (96 intensity channels at 730 and 850 nm) sampled at 11 Hz during four attention tasks. Homer .nirs files were converted to SNIRF without filtering, resampling, or rescaling. Events were derived from nonzero entries in the Homer stimulus matrix, and channel-level quality flags were computed.",
+  "description": "Raw BIDS-NIRS release of 325 continuous-wave fNIRS recordings acquired during four attention tasks (digital cancellation, paced auditory serial addition, Stroop colour-word, and trail making) in people with brain injury and healthy controls. Each recording has 96 optical intensity channels (48 source-detector pairs at 730 and 850 nm), sampled at 11 Hz. The dataset supports investigation of cortical activation and functional connectivity during attention tasks in brain injury.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 48 source-detector pairs at 730 and 850 nm and an 11 Hz sampling rate while participants performed four attention tasks. Original Homer .nirs files were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling. Events were derived from nonzero entries of the Homer stimulus matrix, and channel quality flags were computed for flat and repeated-extremum channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,7 +38,7 @@
       "term": "trail making test"
     },
     {
-      "term": "cortical activation"
+      "term": "PASAT"
     }
   ],
   "related_identifiers": [
@@ -77,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "db36ee7ee7d10f12fc626ed27e3ff4bf39657ec9b01a3d6939fa99cc5bd7fb5e"
+  "source_hash": "2f8b329bbc2e094ed3d19f747293e8bfbb5d7920cd250c355c87f49f905d390e"
 }
