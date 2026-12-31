@@ -38,5 +38,6 @@
   "Version": "1.0.17",
   "EthicsApprovals": [
     "Trial registration ChiCTR2400087755 (sponsor: The General Hospital of Western Theater Command; brain injury group and control group). Ethics review status: Approved; approval date: 12/03/2024 (day/month/year). Consent criterion for brain-injured participants: \"Voluntarily participate in and cooperate with the examination, and the subject/family members sign an informed consent form.\" Source: https://trialsearch.who.int/Trial2.aspx?TrialID=ChiCTR2400087755"
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000848"
 }
