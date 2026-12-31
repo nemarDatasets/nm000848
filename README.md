@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000848-blue)](https://doi.org/10.82901/nemar.nm000848)
+
 # The characteristics of cortical activation and functional connectivity during the performance of different attention tasks in brain-injured patients: A fNIRS study
 
 This raw BIDS-NIRS release contains 325 attention-task recordings from people with brain injury and healthy controls. Each `sub-*` folder and each row in `participants.tsv` represents **one recording**. The conversion census estimated about 87 people. The exact number of individuals is unverified.
